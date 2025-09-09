@@ -86,10 +86,7 @@ gemini-api-chatbol-python/
 - **Rate Limit**: Wait a few minutes if you see quota exceeded errors
 - **Import Error**: Run `pip install -r requirements.txt`
 
-## 📄 License
-
-This project is open source and available under the MIT License.
-
 ---
 
 **Created with ❤️ by Sergie Code**
+
